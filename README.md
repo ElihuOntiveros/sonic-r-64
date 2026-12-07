@@ -1,6 +1,6 @@
 # Sonic R 64 · Port no oficial para Nintendo 64
 
-Sonic R 64 es un proyecto de fans que adapta *Sonic R* a Nintendo 64 con Pyrite64, libdragon y Tiny3D. La versión de Saturn sirve como base para la presentación de los circuitos y la de PC como referencia para el comportamiento de carrera. El prototipo local permite jugar los cinco circuitos y requiere Expansion Pak de 8 MB.
+Sonic R 64 es un port no oficial desarrollado por Elihu Ontiveros. Adapta *Sonic R* a Nintendo 64 con Pyrite64, libdragon y Tiny3D. La versión de Saturn sirve como base para la presentación de los circuitos y la de PC como referencia para el comportamiento de carrera. El prototipo local permite jugar los cinco circuitos y requiere Expansion Pak de 8 MB.
 
 ## Capturas
 
@@ -34,6 +34,22 @@ Los cinco circuitos en el port de Nintendo 64, capturados en emulador durante di
 
 Las cifras proceden de compilaciones y pruebas diferentes. Las vistas de la parrilla y las muestras al inicio describen solo ese encuadre. Las mediciones de vuelta completa publicadas aquí corresponden a Factory. El objetivo sigue siendo mantener 30 FPS durante la carrera, incluidos los tramos más pesados.
 
+## Compilación local
+
+El repositorio público documenta el desarrollo y permite reproducir el análisis de rendimiento. La compilación de la ROM requiere el árbol de desarrollo local completo, con el código del port, el proyecto de Pyrite64 y los recursos convertidos desde las copias locales de Saturn y PC.
+
+El entorno de desarrollo usa Windows con PowerShell, Pyrite64 0.9.0 con su SDK de libdragon y Tiny3D, MSYS2 y Python 3.12. El script local espera Python en `C:/Python312/python.exe`, MSYS2 en `C:/msys64` y Pyrite64 en la ruta configurada en `tools/build.ps1`.
+
+Desde la raíz del proyecto local, con los recursos ya preparados, ejecuta el comando de compilación global.
+
+```powershell
+.\tools\build_global.ps1
+```
+
+El script comprueba los recursos del manifiesto y genera `Sonic_R_64.z64` en la raíz. La compilación normal conserva las escenas y los recursos editados en Pyrite64. Si necesitas regenerar las salidas de compilación, ejecuta `.\tools\build_global.ps1 -Clean`. Esa opción limpia los directorios generados `build/` y `filesystem/` antes de compilar.
+
+Puedes abrir `Sonic_R_64.z64` en Gopher64 o probarla en una Nintendo 64 con Expansion Pak de 8 MB. Desde el repositorio público puedes ejecutar el analizador de Python de la sección siguiente.
+
 ## Qué puedes reproducir
 
 El analizador incluido resume los datos de las vueltas de Reactive Factory y calcula el tiempo medio por cuadro, los FPS equivalentes y el porcentaje de cuadros que cumplen el presupuesto de 30 FPS. Requiere Python 3 y su biblioteca estándar.
@@ -57,4 +73,4 @@ La primera prueba mantuvo el mismo recorte de decorados en ambas resoluciones y 
 
 Esta publicación contiene documentación, capturas, resultados y una herramienta autónoma para analizar las mediciones. Las copias de Saturn y PC, la ROM, los recursos extraídos, el código de terceros y los archivos de compilación quedan en el entorno de trabajo local.
 
-Proyecto independiente de fans sin afiliación con SEGA o Nintendo. Los nombres de los juegos y consolas se usan para identificar el proyecto y su plataforma.
+Proyecto independiente sin afiliación con SEGA o Nintendo. Los nombres de los juegos y consolas se usan para identificar el proyecto y su plataforma.
