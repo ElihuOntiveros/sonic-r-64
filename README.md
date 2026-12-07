@@ -2,6 +2,18 @@
 
 Sonic R 64 es un proyecto de fans que adapta *Sonic R* a Nintendo 64 con Pyrite64, libdragon y Tiny3D. La versión de Saturn sirve como base para la presentación de los circuitos y la de PC como referencia para el comportamiento de carrera. El prototipo local permite jugar los cinco circuitos y requiere Expansion Pak de 8 MB.
 
+## Capturas
+
+Los cinco circuitos en el port de Nintendo 64, capturados en emulador durante distintas pruebas de desarrollo.
+
+| Resort Island | Radical City |
+| --- | --- |
+| ![Sonic en la salida de Resort Island frente al agua y las montañas](docs/capturas/resort-island.png) | ![Tails ante el túnel iluminado de Radical City](docs/capturas/radical-city.png) |
+| **Regal Ruin** | **Reactive Factory** |
+| ![Sonic ante las rampas y las pirámides de Regal Ruin](docs/capturas/regal-ruin.png) | ![Sonic al cruzar la meta de Reactive Factory](docs/capturas/reactive-factory.png) |
+| **Radiant Emerald** | |
+| ![Sonic y sus rivales en la pista multicolor de Radiant Emerald](docs/capturas/radiant-emerald.png) | |
+
 ## Avances del proyecto
 
 - **Menús y modos.** Selector de personaje, selector de circuito con miniaturas 3D giratorias, Grand Prix y cuatro variantes de Time Attack, incluidas las pruebas de globos y persecución.
@@ -43,6 +55,6 @@ La primera prueba mantuvo el mismo recorte de decorados en ambas resoluciones y 
 
 ## Alcance del repositorio
 
-Esta publicación contiene documentación, resultados y una herramienta autónoma para analizar las mediciones. Las copias de Saturn y PC, la ROM, los recursos extraídos, el código de terceros y los archivos de compilación quedan en el entorno de trabajo local.
+Esta publicación contiene documentación, capturas, resultados y una herramienta autónoma para analizar las mediciones. Las copias de Saturn y PC, la ROM, los recursos extraídos, el código de terceros y los archivos de compilación quedan en el entorno de trabajo local.
 
 Proyecto independiente de fans sin afiliación con SEGA o Nintendo. Los nombres de los juegos y consolas se usan para identificar el proyecto y su plataforma.
