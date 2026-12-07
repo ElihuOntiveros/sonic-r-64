@@ -36,19 +36,27 @@ Las cifras proceden de compilaciones y pruebas diferentes. Las vistas de la parr
 
 ## Compilación local
 
-El repositorio público documenta el desarrollo y permite reproducir el análisis de rendimiento. La compilación de la ROM requiere el árbol de desarrollo local completo, con el código del port, el proyecto de Pyrite64 y los recursos convertidos desde las copias locales de Saturn y PC.
+El flujo de desarrollo usa Windows, PowerShell, Pyrite64 0.9.0 con libdragon y Tiny3D, MSYS2 y Python 3.12 con NumPy y Pillow. Los comandos de esta sección se ejecutan en la raíz del proyecto de desarrollo, donde están `project.p64proj`, los scripts y los recursos del port.
 
-El entorno de desarrollo usa Windows con PowerShell, Pyrite64 0.9.0 con su SDK de libdragon y Tiny3D, MSYS2 y Python 3.12. El script local espera Python en `C:/Python312/python.exe`, MSYS2 en `C:/msys64` y Pyrite64 en la ruta configurada en `tools/build.ps1`.
+### Preparar las copias originales
 
-Desde la raíz del proyecto local, con los recursos ya preparados, ejecuta el comando de compilación global.
+Usa un BIN/CUE de Saturn de la edición USA/Brazil y la carpeta de datos de PC. Pasa la ruta al archivo CUE y a la carpeta de PC que contiene `BIN`, `AI`, `music` y `SOUND`.
+
+```powershell
+python .\tools\prepare_sources.py --saturn-cue 'D:\Juegos\Sonic R.cue' --pc-data 'D:\Juegos\Sonic R PC'
+```
+
+El script comprueba la pista de datos de Saturn y los archivos requeridos de PC. Extrae los archivos de Saturn en la caché local y registra la carpeta de PC que usará la conversión de audio.
+
+### Compilar después de editar
 
 ```powershell
 .\tools\build_global.ps1
 ```
 
-El script comprueba los recursos del manifiesto y genera `Sonic_R_64.z64` en la raíz. La compilación normal conserva las escenas y los recursos editados en Pyrite64. Si necesitas regenerar las salidas de compilación, ejecuta `.\tools\build_global.ps1 -Clean`. Esa opción limpia los directorios generados `build/` y `filesystem/` antes de compilar.
+El script comprueba el manifiesto y genera `Sonic_R_64.z64` en la raíz. Puedes indicar tu instalación con `-Editor`, `-Python` y `-MsysRoot`, o configurar `SONICR_PYRITE`, `SONICR_PYTHON` y `SONICR_MSYS_ROOT` como variables de entorno. El SDK de Pyrite64 debe estar instalado dentro de MSYS2. Ejecuta `.\tools\build_global.ps1 -Clean` para regenerar `build/` y `filesystem/`.
 
-Puedes abrir `Sonic_R_64.z64` en Gopher64 o probarla en una Nintendo 64 con Expansion Pak de 8 MB. Desde el repositorio público puedes ejecutar el analizador de Python de la sección siguiente.
+La ROM se puede probar en Gopher64 o en una Nintendo 64 con Expansion Pak de 8 MB. La preparación de entradas está automatizada. Para generar la ROM todavía se necesita el árbol local completo con las escenas editadas, los recursos convertidos y las referencias de PC que usa el port. Este repositorio público contiene la documentación, las capturas y el analizador de rendimiento.
 
 ## Qué puedes reproducir
 
