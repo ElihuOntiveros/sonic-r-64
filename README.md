@@ -36,6 +36,8 @@ Las cifras proceden de compilaciones y pruebas diferentes. Las vistas de la parr
 
 ## Compilación local
 
+**Estado actual.** La prerrelease pública y las dos copias originales todavía son insuficientes para compilar la ROM. Los pasos siguientes documentan el flujo de trabajo del proyecto privado, que incluye el código, las escenas y los recursos preparados.
+
 El flujo de desarrollo usa Windows, PowerShell, Pyrite64 0.9.0 con libdragon y Tiny3D, MSYS2 y Python 3.12 con NumPy y Pillow. Los comandos de esta sección se ejecutan en la raíz del proyecto de desarrollo, donde están `project.p64proj`, los scripts y los recursos del port.
 
 ### Preparar las copias originales
