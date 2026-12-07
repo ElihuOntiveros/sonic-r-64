@@ -4,15 +4,15 @@ Sonic R 64 es un port no oficial desarrollado por Elihu Ontiveros. Adapta *Sonic
 
 ## Capturas
 
-Los cinco circuitos en el port de Nintendo 64, capturados en emulador durante distintas pruebas de desarrollo.
+Los cinco circuitos en Gopher64. Las imágenes muestran la salida desde el modo repetición en una compilación de pruebas del 6 de diciembre de 2026.
 
 | Resort Island | Radical City |
 | --- | --- |
-| ![Sonic en la salida de Resort Island frente al agua y las montañas](docs/capturas/resort-island.png) | ![Tails ante el túnel iluminado de Radical City](docs/capturas/radical-city.png) |
+| ![Sonic y sus rivales en la salida de Resort Island frente al agua y las montañas](docs/capturas/resort-island.png) | ![Tails y los demás corredores ante el túnel iluminado de Radical City](docs/capturas/radical-city.png) |
 | **Regal Ruin** | **Reactive Factory** |
-| ![Sonic ante las rampas y las pirámides de Regal Ruin](docs/capturas/regal-ruin.png) | ![Sonic al cruzar la meta de Reactive Factory](docs/capturas/reactive-factory.png) |
+| ![Knuckles en la salida de Regal Ruin con las rampas y las pirámides al fondo](docs/capturas/regal-ruin.png) | ![Amy y los otros corredores en la parrilla de Reactive Factory](docs/capturas/reactive-factory.png) |
 | **Radiant Emerald** | |
-| ![Sonic y sus rivales en la pista multicolor de Radiant Emerald](docs/capturas/radiant-emerald.png) | |
+| ![Eggman y los otros corredores en la pista multicolor de Radiant Emerald](docs/capturas/radiant-emerald.png) | |
 
 ## Avances del proyecto
 
