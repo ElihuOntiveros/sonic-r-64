@@ -1,0 +1,9 @@
+experiment,platform,configuration,lap,frames,mean_us,p95_us,frames_within_33333_us
+Resolución directa,N64,320x240,1,1212,50277,69273,127
+Resolución directa,N64,256x192,2,1316,46308,65287,200
+Resolución directa,N64,256x192,3,1316,46299,65444,200
+Resolución directa,N64,320x240,4,1216,50138,69205,130
+Distancia del suelo,Gopher64,Referencia,1,1498,40680,60495,385
+Distancia del suelo,Gopher64,34 m,2,1539,39563,59210,428
+Distancia del suelo,Gopher64,34 m,3,1535,39689,58873,416
+Distancia del suelo,Gopher64,Referencia,4,1500,40620,60899,398

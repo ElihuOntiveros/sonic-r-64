@@ -1,0 +1,49 @@
+# Copias del juego y recursos extraídos
+**/[Ss]onic R [Ss]aturn/
+**/[Ss]onic R [Dd]ecompiled/
+**/[Ss]onic R [Pp][Cc]/
+**/[Ss]onic_R_ISO/
+**/originals/
+**/game-copies/
+**/saturn-disc/
+**/pc-disc/
+**/extracted/
+/assets/
+/scratch/
+
+# Imágenes de disco, ROMs y archivos del emulador
+*.[zZ]64
+*.[vV]64
+*.[nN]64
+*.[rR][oO][mM]
+*.[iI][sS][oO]
+*.[bB][iI][nN]
+*.[cC][uU][eE]
+*.[cC][hH][dD]
+*.[mM][dD][fF]
+*.[mM][dD][sS]
+*.[iI][mM][gG]
+*.eeprom
+*.eep
+*.sra
+*.fla
+*.save
+*.sav
+*.state
+*.st0
+*.st1
+
+# Compilación, registros y configuración local
+/build/
+/filesystem/
+/validation/
+/metadata/
+.cache/
+__pycache__/
+*.py[cod]
+*.log
+*.zip
+*.7z
+*.rar
+*.env
+.env.*
