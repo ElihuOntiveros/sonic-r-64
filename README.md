@@ -1,6 +1,26 @@
 # Sonic R 64 · Port no oficial para Nintendo 64
 
-Sonic R 64 es un proyecto de fans que explora la adaptación de *Sonic R* a Nintendo 64 tomando como referencia las versiones de Saturn y PC. Este repositorio documenta el trabajo de optimización del renderizador, cámara y colisiones, con mediciones en emulador y consola.
+Sonic R 64 es un proyecto de fans que adapta *Sonic R* a Nintendo 64 con Pyrite64, libdragon y Tiny3D. La versión de Saturn sirve como base para la presentación de los circuitos y la de PC como referencia para el comportamiento de carrera. El prototipo local permite jugar los cinco circuitos y requiere Expansion Pak de 8 MB.
+
+## Avances del proyecto
+
+- **Menús y modos.** Selector de personaje, selector de circuito con miniaturas 3D giratorias, Grand Prix y cuatro variantes de Time Attack, incluidas las pruebas de globos y persecución.
+- **Carrera y controles.** Control analógico de N64, balanceo en curvas, cámaras de salida y seguimiento, rivales que corren por carriles distintos y validación de vueltas al tomar rutas alternativas.
+- **Mecánicas de pista.** Rampas, saltos con control en el aire, loopings, puertas que cobran anillos y coleccionables. Hay pruebas específicas para las pendientes pronunciadas y para recuperar el control al salir de un looping.
+- **Presentación.** HUD con clasificación, parciales y minimapa, cuenta de salida, celebración, resultados con repetición, opciones de audio y guardado de ajustes cuando el cartucho ofrece EEPROM.
+- **Renderizado.** Selección de filtro vecino o bilineal, alcance de dibujo ajustable, variantes de hora del día, reflejo de agua y efecto arcoíris en Radiant Emerald. El trabajo de rendimiento incluye agrupación por material, descarte por cámara y mediciones en N64 real.
+
+## Estado y rendimiento por circuito
+
+| Circuito | Avances destacados | Rendimiento observado |
+| --- | --- | --- |
+| **Resort Island** | Looping, puertas de anillos y ajustes de cámara cerca del puente. | **25,9 FPS** en Gopher64, vista fija en la parrilla con todo activo. |
+| **Radical City** | Colisiones por capas, trampolines, puertas y seguimiento de los cuatro rivales en la primera bajada. | **25,2 FPS** en Gopher64, justo después de GO con cinco corredores y alcance CORTO. |
+| **Regal Ruin** | Looping en ambos sentidos, seis superficies de lanzamiento verificadas y puertas de anillos. | **19,7 FPS** en Gopher64, al inicio de Grand Prix en una compilación de validación. |
+| **Reactive Factory** | Bucle probado en ambos sentidos con Sonic y Amy, 46 conos con respuesta individual y recorte selectivo de suelo y adornos lejanos. | **25,24 FPS** en una vuelta de prueba en Gopher64 a 320×240. La variante de salida directa a 256×192 midió **21,60 FPS** en N64. |
+| **Radiant Emerald** | Arcoíris animado y recuperación de movimiento en la subida al nivel superior. | **27,5 FPS** con arcoíris y **32,1 FPS** sin él, en una vista fija de Gopher64 con cinco corredores. |
+
+Las cifras proceden de compilaciones y pruebas diferentes. Las vistas de la parrilla y las muestras al inicio describen solo ese encuadre. Las mediciones de vuelta completa publicadas aquí corresponden a Factory. El objetivo sigue siendo mantener 30 FPS durante la carrera, incluidos los tramos más pesados.
 
 ## Qué puedes reproducir
 
@@ -12,7 +32,7 @@ python tools/summarize_benchmarks.py
 
 El CSV contiene mediciones por vuelta. Las comparaciones conservan la ruta, cinco corredores y dos controles por experimento. El porcentaje dentro de presupuesto usa 33.333 microsegundos por cuadro. Los FPS equivalentes se obtienen del tiempo medio ponderado por número de cuadros.
 
-## Resultados de Factory
+## Comparaciones de vuelta completa en Factory
 
 | Prueba | Plataforma | Referencia | Variante |
 | --- | --- | ---: | ---: |
